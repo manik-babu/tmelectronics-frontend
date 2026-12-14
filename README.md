@@ -1,2 +1,2 @@
 # TM Electronics 
-This is an ecommerce website for an Tech shop.
+This is an e-commerce website for an Tech shop.
